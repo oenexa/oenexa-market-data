@@ -1,4 +1,4 @@
-﻿# API Specification: oenexa-market-data
+# API Specification: oenexa-market-data
 
 > **Synchronous Protocol:** REST (OpenAPI 3.1) / gRPC (HTTP/2)  
 > **Base Path:** /v1  
